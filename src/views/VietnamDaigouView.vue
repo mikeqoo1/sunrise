@@ -3,6 +3,8 @@ const photoBase = `${import.meta.env.BASE_URL}vietnam/`;
 
 const orders = [
   { buyer: "快樂阿賢", product: "始祖鳥標誌連帽外套", color: "淺灰", size: "XL" },
+  { buyer: "快樂阿業", product: "始祖鳥標誌淺灰格紋立領外套", color: "淺灰", size: "L" },
+  { buyer: "快樂阿業", product: "加拿大鵝（想購，款式待確認）", color: "待確認", size: "待確認" },
 ];
 
 const items: {
